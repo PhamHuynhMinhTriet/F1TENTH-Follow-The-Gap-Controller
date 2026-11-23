@@ -240,10 +240,33 @@ The controller must be tested in the simulator to verify collision-free driving,
 
 | Mode | Maximum Speed (m/s) | Best Lap Time (s) | Notes |
 |---|---:|---:|---|
-| Testing | TBD | TBD | Pending simulation |
-| Competition | TBD | TBD | Pending competition |
+| Testing | 50.00 | 50.16 | Completed 10 laps, all CLEAN |
+| Competition | 50.00 | N/A | Competition results not available |
 
-Actual results will be added after simulation testing.
+### Testing Results – 10 Laps
+
+| Lap | Lap Time (s) | Status |
+|---:|---:|---|
+| 1 | 50.96 | CLEAN |
+| 2 | 50.85 | CLEAN |
+| 3 | 50.31 | CLEAN |
+| 4 | 50.93 | CLEAN |
+| 5 | 51.16 | CLEAN |
+| 6 | 50.68 | CLEAN |
+| 7 | 50.16 | CLEAN |
+| 8 | 51.21 | CLEAN |
+| 9 | 50.87 | CLEAN |
+| 10 | 50.25 | CLEAN |
+
+### Performance Summary
+
+- Maximum Speed Setting: 50.00
+- Best Lap Time: 50.16 s
+- Average Lap Time: 50.74 s
+- Total Time: 507.38 s
+- Completed Laps: 10/10
+- Clean Laps: 10/10
+- Minimum Wall Clearance: 0.40 m
 
 ## 11. Video Demonstration
 

@@ -272,7 +272,7 @@ The controller must be tested in the simulator to verify collision-free driving,
 
 The following video demonstrates the F1TENTH autonomous racing controller and its operation.
 
-**Simulation Video:** [Watch the F1TENTH Catalunya Demonstration](https://www.youtube.com/watch?v=gBrnQjDW3K0)
+**Simulation Video:** [Watch the F1TENTH Catalunya Demonstration](https://www.youtube.com/watch?v=6euCGZO7tko)
 
 The video is provided as visual evidence of the project implementation and controller operation.
 
